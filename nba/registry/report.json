@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-11-13T21:46:48.491081+00:00",
-  "new_matches": 9,
-  "new_bets": 6,
+  "updated_at": "2026-11-14T20:20:53.510179+00:00",
+  "new_matches": 5,
+  "new_bets": 3,
   "odds_api_quota": {
-    "x-requests-remaining": "422",
-    "x-requests-used": "78",
+    "x-requests-remaining": "416",
+    "x-requests-used": "84",
     "x-requests-last": "1"
   },
-  "matches_logged": 85,
-  "matches_settled": 76,
-  "bets_settled": 54,
-  "brier_model": 0.1827,
-  "brier_market": 0.1672,
-  "profit_units": -17.98,
-  "roi": -0.333,
-  "roi_std_error": 0.1311,
-  "win_rate": 0.3704
+  "matches_logged": 90,
+  "matches_settled": 85,
+  "bets_settled": 60,
+  "brier_model": 0.189,
+  "brier_market": 0.1736,
+  "profit_units": -17.52,
+  "roi": -0.292,
+  "roi_std_error": 0.1345,
+  "win_rate": 0.3667
 }
